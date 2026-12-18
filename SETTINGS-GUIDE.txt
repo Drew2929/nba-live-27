@@ -1,0 +1,51 @@
+NBA LIVE 27 (NBA Live 10 mod for RPCS3) - SETTINGS GUIDE
+==========================================================
+Pick the column that matches your PC. All RPCS3 settings are per-game:
+in RPCS3, right-click NBA LIVE 27 > "Change Custom Configuration".
+
+WHAT COUNTS AS HIGH-END / LOW-END
+  High-end : 8+ core CPU from the last few years (Ryzen 5000/7000, Intel 12th gen+)
+             and a strong graphics card (RTX 3070 / RX 6800 or better)
+  Low-end  : 4-6 core CPU, laptop, or older/entry graphics card
+
+RPCS3 SETTINGS                     HIGH-END                 LOW-END
+-------------------------------------------------------------------------------
+GPU > Renderer                     Vulkan                   Vulkan
+GPU > Resolution Scale             300%                     100% - 150%
+GPU > Anisotropic Filter           16x                      4x
+GPU > Anti-Aliasing (MSAA)         Auto                     Disabled
+GPU > VSync                        On                       On
+GPU > Shader Mode                  Async (multi-threaded)   Async (multi-threaded)
+GPU > Multithreaded RSX            On (off if glitches)     On
+CPU > PPU / SPU Decoder            Recompiler (LLVM)        Recompiler (LLVM)
+CPU > SPU Block Size               Safe                     Safe
+Advanced > Frame Limit             Auto                     Auto
+
+LIGHTING (RESHADE) - press HOME in game to open the menu
+  Effect          What it does                         HIGH-END        LOW-END
+  MXAO            soft shadows + natural light bounce  ON             OFF
+  SSR             floor reflections                    OFF*           OFF
+  StandsHaze      dark arena haze over the crowd       ON             ON
+  ShadowLift      brightens dark areas a little        ON             ON
+  * SSR looks nice but can leave "ghost" trails behind fast players.
+    Turn it on only if you don't see trails.
+
+FIXES FOR COMMON PROBLEMS
+  Ghosting / trails behind players .... turn SSR off (Home menu).
+  Stutter or slow motion .............. lower Resolution Scale first,
+                                        then turn MXAO off.
+  Screen tearing ...................... VSync on.
+  Too dark / too bright ............... Home menu > MXAO > "Indirect
+                                        Lighting Amount" (lower = softer),
+                                        or StandsHaze > Strength.
+  Court looks foggy ................... StandsHaze > raise "Start distance".
+  Black bars on wide monitors ......... normal - the game is 16:9.
+  First minutes stutter a little ...... normal - RPCS3 is building its
+                                        shader cache; it goes away.
+  New rosters not showing ............. start a NEW season/franchise;
+                                        old saves keep their old rosters.
+
+SHARING THE MOD
+  - Share these settings only. Everyone needs their OWN copy of NBA Live 10
+    (PS3, BLUS30393) and their own RPCS3.
+  - Pass this guide and the README along.
